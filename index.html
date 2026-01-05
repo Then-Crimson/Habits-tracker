@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de Hábitos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Control de Hábitos</h1>
+        <div class="header-actions">
+          <button id="toggleTheme">🌙</button>
+          <button id="exportPDF">📄 PDF</button>
+          <button id="exportExcel">📊 Excel</button>
+        </div>
+      </header>
+
+<section class="add-habit">
+  <input type="text" id="habitInput" placeholder="Nuevo hábito">
+  <button id="addHabit">➕</button>
+</section>
+
+<section id="habitsContainer"></section>
+
+<section class="global-chart">
+  <h2>📊 Progreso general</h2>
+  <div class="chart-container">
+    <canvas id="globalChart"></canvas>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
